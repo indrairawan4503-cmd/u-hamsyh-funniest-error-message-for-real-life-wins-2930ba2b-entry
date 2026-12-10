@@ -1,0 +1,1 @@
+ERR_INTERNET_DISCONNECTED: Your Wi-Fi died mid-sentence, so your boss now thinks you resigned mid-word.
